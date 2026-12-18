@@ -1,0 +1,620 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01289AA797E46C579B922155 /* RouteRecommendation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BBB1001CE5BD9EBE9EBE81F /* RouteRecommendation.swift */; };
+		06DAB49C88B8CA5055308C1B /* RoutinePlaceSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BC12DF80832A6E486D7E832 /* RoutinePlaceSearchView.swift */; };
+		08A13FADCD50C893EDC884A4 /* BusJourneyContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55A78AEFC27C941989EB3976 /* BusJourneyContext.swift */; };
+		0AFC0DEBF100D7413C1A1884 /* JourneyRouteSelectionIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAD17CCCA26F0C565A8E7EAB /* JourneyRouteSelectionIntents.swift */; };
+		0EE343C30A976BD6DF43A9B6 /* RefreshJourneyIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16881C35598DF7FEB8299757 /* RefreshJourneyIntent.swift */; };
+		0F3522FAE5B786A900F7FB3C /* GyeonggiBusService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05381A7B601B47E52FEC4A05 /* GyeonggiBusService.swift */; };
+		1CA4826FA8205E1ABB7F4D37 /* JourneyRouteSelectionIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAD17CCCA26F0C565A8E7EAB /* JourneyRouteSelectionIntents.swift */; };
+		231664A3AC272A43BC4D40D6 /* LocalSecrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6C041392A79834E72569887 /* LocalSecrets.swift */; };
+		33E3AC8CE7649A7A736004F4 /* RoutineEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D15858A3266CE734EFDB5DBF /* RoutineEditorView.swift */; };
+		451DE2779FF75E6F91F0F698 /* CurrentLocationProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 899A4D3F1E4591EEA84FB801 /* CurrentLocationProbe.swift */; };
+		470C61A9EA7392F88368162A /* SubwayJourneyRefresh.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041002BD6EA10A0EDA98780A /* SubwayJourneyRefresh.swift */; };
+		506E2F527C8D0048867C01F6 /* LiveActivityTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4290F0283011446C4D5B862E /* LiveActivityTestView.swift */; };
+		50D7D35EC372C683EBA57B2D /* CurrentLocationProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 899A4D3F1E4591EEA84FB801 /* CurrentLocationProbe.swift */; };
+		525B3124060B480CC99463B9 /* JourneyLocationTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DFE1E83E9B739545B689C7E /* JourneyLocationTracker.swift */; };
+		58F0CF4FD83E49E20523F507 /* SubwayJourneyIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EF7BB93E21F5722E8753332 /* SubwayJourneyIntents.swift */; };
+		600C83E86DBA9752FD85CB42 /* JourneyLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = FACB5739B112BEE3E0ED2214 /* JourneyLiveActivity.swift */; };
+		62184C09CAD047303D33656A /* ReplenishRoutineIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73C657216FFC9ADE8419D7A9 /* ReplenishRoutineIntent.swift */; };
+		6926A3A707DC4FB40B8D658A /* RefreshJourneyIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16881C35598DF7FEB8299757 /* RefreshJourneyIntent.swift */; };
+		69513589F20D9281E805299C /* SubwayJourneyRefresh.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041002BD6EA10A0EDA98780A /* SubwayJourneyRefresh.swift */; };
+		6DF23E524464A50AF948F33A /* SwitchJourneyRouteIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC8923E8D251352303C80300 /* SwitchJourneyRouteIntent.swift */; };
+		70EDBD5C5B3BA35C99E7A06B /* ShowJourneyGuidanceIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 867A632D4E1B1419041C5AAD /* ShowJourneyGuidanceIntent.swift */; };
+		72D72FA5C9884AF0AA2C5C6D /* CalendarEventService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A6BBD3BD4970B680D2AAEF9 /* CalendarEventService.swift */; };
+		74088D4FD96B23BA118784DB /* BusSubwayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFA282EBCF0CC4437F05F085 /* BusSubwayApp.swift */; };
+		7BED0D50D051B5D8C471D1BA /* JourneyActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77682F0FACFED8DF002B0A1E /* JourneyActivityAttributes.swift */; };
+		7C5F9A7905FCEC3005CEB03B /* ToggleJourneyPageIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 795B789C941FA35DB63CE975 /* ToggleJourneyPageIntent.swift */; };
+		7CE46CA1696C58BADD9A77F7 /* SubwayJourneyContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB386D8E9DE21910CDD634D0 /* SubwayJourneyContext.swift */; };
+		82ED1385E289218C1B7FAD6E /* ToggleJourneyPageIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 795B789C941FA35DB63CE975 /* ToggleJourneyPageIntent.swift */; };
+		832415E16C9E4FAB6082D8E5 /* BUSSUBPrototypeWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 4499FF079855F990C78CDC22 /* BUSSUBPrototypeWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8533708F45FCB9BE16F132FA /* RecurringRoutineService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A26B8EF1C5E029A20CD3612A /* RecurringRoutineService.swift */; };
+		8CDEC1FA1A1B9A6A7FEB95AF /* JourneyActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77682F0FACFED8DF002B0A1E /* JourneyActivityAttributes.swift */; };
+		99300BBD4749BFBF2A042A10 /* KakaoWalkingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08C9FCE8C2716655272A51DA /* KakaoWalkingService.swift */; };
+		9A9256D96103D1E1656531B2 /* JourneyRouteDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C6CA936A72E52C174D7FC2D /* JourneyRouteDisplay.swift */; };
+		A0E163DB0CDC6238BCAEEDF5 /* BusSubwayWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = C138AE3CFD42A70272A04DF0 /* BusSubwayWidget.swift */; };
+		A2BD2BAD0EEC8132DFD7DFBC /* ShowJourneyGuidanceIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 867A632D4E1B1419041C5AAD /* ShowJourneyGuidanceIntent.swift */; };
+		A2FDF382C19BE75FE64F5974 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 47C0391C0B6695306EB5F562 /* Assets.xcassets */; };
+		A7A684072DB5985B63EDBAE1 /* SubwayJourneyIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EF7BB93E21F5722E8753332 /* SubwayJourneyIntents.swift */; };
+		AA2C227AE35755BCB29E9EF7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 967A21475C5A19B33B9BFD19 /* Assets.xcassets */; };
+		AD3A416E64E1A46F544029E6 /* RouteRecommendation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BBB1001CE5BD9EBE9EBE81F /* RouteRecommendation.swift */; };
+		B3DE2D28470573837FE529AB /* GyeonggiBusService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05381A7B601B47E52FEC4A05 /* GyeonggiBusService.swift */; };
+		B951AC1E06BED07B49DF6320 /* KakaoTransitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F95DBBA9923D258AA88F2621 /* KakaoTransitService.swift */; };
+		BE44E980293FF74FC0966498 /* LocationPermissionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE1668A9D8CA261CF022452A /* LocationPermissionManager.swift */; };
+		CA63B012CB3E87733FE0BF61 /* KakaoTransitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F95DBBA9923D258AA88F2621 /* KakaoTransitService.swift */; };
+		CE37CDEC8701CA31A94270E2 /* JourneyRouteDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C6CA936A72E52C174D7FC2D /* JourneyRouteDisplay.swift */; };
+		D06812134BD5365084793E14 /* KakaoWalkingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08C9FCE8C2716655272A51DA /* KakaoWalkingService.swift */; };
+		D08BE26296F0BBB5A184888B /* BusJourneyContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55A78AEFC27C941989EB3976 /* BusJourneyContext.swift */; };
+		D10A57F86220452608082C13 /* LocalSecrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6C041392A79834E72569887 /* LocalSecrets.swift */; };
+		DFEA1ECB29DD3E966521BD64 /* PreliminaryReminderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDDF797B23D314689DC71FAB /* PreliminaryReminderService.swift */; };
+		E56DE15C21EDAE23C4380B06 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0329F23C35AB4424B2E1AFFF /* ContentView.swift */; };
+		E5E7AD1619F737A0326EDB6D /* BusBoardingWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFEE6EADB731A24FCD44C705 /* BusBoardingWindow.swift */; };
+		EBE5D7E1C166DADBE8AF8A88 /* SwitchJourneyRouteIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC8923E8D251352303C80300 /* SwitchJourneyRouteIntent.swift */; };
+		F30F858BB0278682758D9051 /* BusBoardingWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFEE6EADB731A24FCD44C705 /* BusBoardingWindow.swift */; };
+		F46C871FDD5C465827B1DDB9 /* SubwayJourneyContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB386D8E9DE21910CDD634D0 /* SubwayJourneyContext.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FB35854769AD13A6DB7122FB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9219885496BE49DE18CBC394 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1782E30C8E5EF066E6EFC2E5;
+			remoteInfo = BUSSUBPrototypeWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8B75A36E41EFD9DD662A0792 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				832415E16C9E4FAB6082D8E5 /* BUSSUBPrototypeWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0329F23C35AB4424B2E1AFFF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		041002BD6EA10A0EDA98780A /* SubwayJourneyRefresh.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubwayJourneyRefresh.swift; sourceTree = "<group>"; };
+		05381A7B601B47E52FEC4A05 /* GyeonggiBusService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GyeonggiBusService.swift; sourceTree = "<group>"; };
+		08B2467CCB3F151214E71FD1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		08C9FCE8C2716655272A51DA /* KakaoWalkingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KakaoWalkingService.swift; sourceTree = "<group>"; };
+		10C3F70644DBBD00E41D0EA4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		16881C35598DF7FEB8299757 /* RefreshJourneyIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RefreshJourneyIntent.swift; sourceTree = "<group>"; };
+		1BBB1001CE5BD9EBE9EBE81F /* RouteRecommendation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteRecommendation.swift; sourceTree = "<group>"; };
+		1C6CA936A72E52C174D7FC2D /* JourneyRouteDisplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JourneyRouteDisplay.swift; sourceTree = "<group>"; };
+		4290F0283011446C4D5B862E /* LiveActivityTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityTestView.swift; sourceTree = "<group>"; };
+		4499FF079855F990C78CDC22 /* BUSSUBPrototypeWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = BUSSUBPrototypeWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		47C0391C0B6695306EB5F562 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4BC12DF80832A6E486D7E832 /* RoutinePlaceSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutinePlaceSearchView.swift; sourceTree = "<group>"; };
+		4EF7BB93E21F5722E8753332 /* SubwayJourneyIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubwayJourneyIntents.swift; sourceTree = "<group>"; };
+		55A78AEFC27C941989EB3976 /* BusJourneyContext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusJourneyContext.swift; sourceTree = "<group>"; };
+		73C657216FFC9ADE8419D7A9 /* ReplenishRoutineIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReplenishRoutineIntent.swift; sourceTree = "<group>"; };
+		77682F0FACFED8DF002B0A1E /* JourneyActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JourneyActivityAttributes.swift; sourceTree = "<group>"; };
+		795B789C941FA35DB63CE975 /* ToggleJourneyPageIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToggleJourneyPageIntent.swift; sourceTree = "<group>"; };
+		7A6BBD3BD4970B680D2AAEF9 /* CalendarEventService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarEventService.swift; sourceTree = "<group>"; };
+		7DFE1E83E9B739545B689C7E /* JourneyLocationTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JourneyLocationTracker.swift; sourceTree = "<group>"; };
+		867A632D4E1B1419041C5AAD /* ShowJourneyGuidanceIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShowJourneyGuidanceIntent.swift; sourceTree = "<group>"; };
+		899A4D3F1E4591EEA84FB801 /* CurrentLocationProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrentLocationProbe.swift; sourceTree = "<group>"; };
+		967A21475C5A19B33B9BFD19 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A26B8EF1C5E029A20CD3612A /* RecurringRoutineService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecurringRoutineService.swift; sourceTree = "<group>"; };
+		A3588282DB9C7865834CB849 /* BUSSUBPrototype.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BUSSUBPrototype.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC8923E8D251352303C80300 /* SwitchJourneyRouteIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwitchJourneyRouteIntent.swift; sourceTree = "<group>"; };
+		BFA282EBCF0CC4437F05F085 /* BusSubwayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusSubwayApp.swift; sourceTree = "<group>"; };
+		C138AE3CFD42A70272A04DF0 /* BusSubwayWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusSubwayWidget.swift; sourceTree = "<group>"; };
+		C6C041392A79834E72569887 /* LocalSecrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalSecrets.swift; sourceTree = "<group>"; };
+		CDDF797B23D314689DC71FAB /* PreliminaryReminderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreliminaryReminderService.swift; sourceTree = "<group>"; };
+		D15858A3266CE734EFDB5DBF /* RoutineEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutineEditorView.swift; sourceTree = "<group>"; };
+		DEE1FF298722AEC20FECAE08 /* BusSubwayApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BusSubwayApp.entitlements; sourceTree = "<group>"; };
+		EAD17CCCA26F0C565A8E7EAB /* JourneyRouteSelectionIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JourneyRouteSelectionIntents.swift; sourceTree = "<group>"; };
+		EB386D8E9DE21910CDD634D0 /* SubwayJourneyContext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubwayJourneyContext.swift; sourceTree = "<group>"; };
+		EE1668A9D8CA261CF022452A /* LocationPermissionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationPermissionManager.swift; sourceTree = "<group>"; };
+		F95DBBA9923D258AA88F2621 /* KakaoTransitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KakaoTransitService.swift; sourceTree = "<group>"; };
+		FACB5739B112BEE3E0ED2214 /* JourneyLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JourneyLiveActivity.swift; sourceTree = "<group>"; };
+		FFEE6EADB731A24FCD44C705 /* BusBoardingWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusBoardingWindow.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		047A577FA853AF797ED48205 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A3588282DB9C7865834CB849 /* BUSSUBPrototype.app */,
+				4499FF079855F990C78CDC22 /* BUSSUBPrototypeWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		25CE4192F547113870682A61 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				FFEE6EADB731A24FCD44C705 /* BusBoardingWindow.swift */,
+				55A78AEFC27C941989EB3976 /* BusJourneyContext.swift */,
+				899A4D3F1E4591EEA84FB801 /* CurrentLocationProbe.swift */,
+				77682F0FACFED8DF002B0A1E /* JourneyActivityAttributes.swift */,
+				1C6CA936A72E52C174D7FC2D /* JourneyRouteDisplay.swift */,
+				EAD17CCCA26F0C565A8E7EAB /* JourneyRouteSelectionIntents.swift */,
+				16881C35598DF7FEB8299757 /* RefreshJourneyIntent.swift */,
+				867A632D4E1B1419041C5AAD /* ShowJourneyGuidanceIntent.swift */,
+				EB386D8E9DE21910CDD634D0 /* SubwayJourneyContext.swift */,
+				4EF7BB93E21F5722E8753332 /* SubwayJourneyIntents.swift */,
+				041002BD6EA10A0EDA98780A /* SubwayJourneyRefresh.swift */,
+				AC8923E8D251352303C80300 /* SwitchJourneyRouteIntent.swift */,
+				795B789C941FA35DB63CE975 /* ToggleJourneyPageIntent.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		43FA0FC8BCF38F31B1026088 /* BusSubwayWidget */ = {
+			isa = PBXGroup;
+			children = (
+				47C0391C0B6695306EB5F562 /* Assets.xcassets */,
+				C138AE3CFD42A70272A04DF0 /* BusSubwayWidget.swift */,
+				10C3F70644DBBD00E41D0EA4 /* Info.plist */,
+				FACB5739B112BEE3E0ED2214 /* JourneyLiveActivity.swift */,
+			);
+			path = BusSubwayWidget;
+			sourceTree = "<group>";
+		};
+		49894D2BEE51CEF2DD4D5871 = {
+			isa = PBXGroup;
+			children = (
+				B7BCC24EDEA6199C68CE61F7 /* BusSubwayApp */,
+				43FA0FC8BCF38F31B1026088 /* BusSubwayWidget */,
+				25CE4192F547113870682A61 /* Shared */,
+				047A577FA853AF797ED48205 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B7BCC24EDEA6199C68CE61F7 /* BusSubwayApp */ = {
+			isa = PBXGroup;
+			children = (
+				967A21475C5A19B33B9BFD19 /* Assets.xcassets */,
+				DEE1FF298722AEC20FECAE08 /* BusSubwayApp.entitlements */,
+				BFA282EBCF0CC4437F05F085 /* BusSubwayApp.swift */,
+				7A6BBD3BD4970B680D2AAEF9 /* CalendarEventService.swift */,
+				0329F23C35AB4424B2E1AFFF /* ContentView.swift */,
+				05381A7B601B47E52FEC4A05 /* GyeonggiBusService.swift */,
+				08B2467CCB3F151214E71FD1 /* Info.plist */,
+				7DFE1E83E9B739545B689C7E /* JourneyLocationTracker.swift */,
+				F95DBBA9923D258AA88F2621 /* KakaoTransitService.swift */,
+				08C9FCE8C2716655272A51DA /* KakaoWalkingService.swift */,
+				4290F0283011446C4D5B862E /* LiveActivityTestView.swift */,
+				C6C041392A79834E72569887 /* LocalSecrets.swift */,
+				EE1668A9D8CA261CF022452A /* LocationPermissionManager.swift */,
+				CDDF797B23D314689DC71FAB /* PreliminaryReminderService.swift */,
+				A26B8EF1C5E029A20CD3612A /* RecurringRoutineService.swift */,
+				73C657216FFC9ADE8419D7A9 /* ReplenishRoutineIntent.swift */,
+				1BBB1001CE5BD9EBE9EBE81F /* RouteRecommendation.swift */,
+				D15858A3266CE734EFDB5DBF /* RoutineEditorView.swift */,
+				4BC12DF80832A6E486D7E832 /* RoutinePlaceSearchView.swift */,
+			);
+			path = BusSubwayApp;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1782E30C8E5EF066E6EFC2E5 /* BUSSUBPrototypeWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6C7AE9BCCCFD0AC773D404FC /* Build configuration list for PBXNativeTarget "BUSSUBPrototypeWidget" */;
+			buildPhases = (
+				176EDCE137AC724F9AEB0B56 /* Sources */,
+				AE493B9755CD7647C9633B9D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BUSSUBPrototypeWidget;
+			packageProductDependencies = (
+			);
+			productName = BUSSUBPrototypeWidget;
+			productReference = 4499FF079855F990C78CDC22 /* BUSSUBPrototypeWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		7610C8B0EE4C572A15195D21 /* BUSSUBPrototype */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 41C1E89337FD609883B17F3D /* Build configuration list for PBXNativeTarget "BUSSUBPrototype" */;
+			buildPhases = (
+				257BB0F9604FD14DF25776E0 /* Sources */,
+				1E8079C17BFE0B1CC7C5C015 /* Resources */,
+				8B75A36E41EFD9DD662A0792 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8069AC85FBAE1BCBB1528531 /* PBXTargetDependency */,
+			);
+			name = BUSSUBPrototype;
+			packageProductDependencies = (
+			);
+			productName = BUSSUBPrototype;
+			productReference = A3588282DB9C7865834CB849 /* BUSSUBPrototype.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9219885496BE49DE18CBC394 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1782E30C8E5EF066E6EFC2E5 = {
+						DevelopmentTeam = CQ3FX3LA62;
+						ProvisioningStyle = Automatic;
+					};
+					7610C8B0EE4C572A15195D21 = {
+						DevelopmentTeam = CQ3FX3LA62;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 678C1300AF5753867AECAC0D /* Build configuration list for PBXProject "BUSSUBPrototype" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 49894D2BEE51CEF2DD4D5871;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 047A577FA853AF797ED48205 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7610C8B0EE4C572A15195D21 /* BUSSUBPrototype */,
+				1782E30C8E5EF066E6EFC2E5 /* BUSSUBPrototypeWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1E8079C17BFE0B1CC7C5C015 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA2C227AE35755BCB29E9EF7 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AE493B9755CD7647C9633B9D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2FDF382C19BE75FE64F5974 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		176EDCE137AC724F9AEB0B56 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F30F858BB0278682758D9051 /* BusBoardingWindow.swift in Sources */,
+				D08BE26296F0BBB5A184888B /* BusJourneyContext.swift in Sources */,
+				A0E163DB0CDC6238BCAEEDF5 /* BusSubwayWidget.swift in Sources */,
+				451DE2779FF75E6F91F0F698 /* CurrentLocationProbe.swift in Sources */,
+				0F3522FAE5B786A900F7FB3C /* GyeonggiBusService.swift in Sources */,
+				8CDEC1FA1A1B9A6A7FEB95AF /* JourneyActivityAttributes.swift in Sources */,
+				600C83E86DBA9752FD85CB42 /* JourneyLiveActivity.swift in Sources */,
+				9A9256D96103D1E1656531B2 /* JourneyRouteDisplay.swift in Sources */,
+				1CA4826FA8205E1ABB7F4D37 /* JourneyRouteSelectionIntents.swift in Sources */,
+				B951AC1E06BED07B49DF6320 /* KakaoTransitService.swift in Sources */,
+				99300BBD4749BFBF2A042A10 /* KakaoWalkingService.swift in Sources */,
+				231664A3AC272A43BC4D40D6 /* LocalSecrets.swift in Sources */,
+				0EE343C30A976BD6DF43A9B6 /* RefreshJourneyIntent.swift in Sources */,
+				AD3A416E64E1A46F544029E6 /* RouteRecommendation.swift in Sources */,
+				70EDBD5C5B3BA35C99E7A06B /* ShowJourneyGuidanceIntent.swift in Sources */,
+				F46C871FDD5C465827B1DDB9 /* SubwayJourneyContext.swift in Sources */,
+				58F0CF4FD83E49E20523F507 /* SubwayJourneyIntents.swift in Sources */,
+				69513589F20D9281E805299C /* SubwayJourneyRefresh.swift in Sources */,
+				EBE5D7E1C166DADBE8AF8A88 /* SwitchJourneyRouteIntent.swift in Sources */,
+				7C5F9A7905FCEC3005CEB03B /* ToggleJourneyPageIntent.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		257BB0F9604FD14DF25776E0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5E7AD1619F737A0326EDB6D /* BusBoardingWindow.swift in Sources */,
+				08A13FADCD50C893EDC884A4 /* BusJourneyContext.swift in Sources */,
+				74088D4FD96B23BA118784DB /* BusSubwayApp.swift in Sources */,
+				72D72FA5C9884AF0AA2C5C6D /* CalendarEventService.swift in Sources */,
+				E56DE15C21EDAE23C4380B06 /* ContentView.swift in Sources */,
+				50D7D35EC372C683EBA57B2D /* CurrentLocationProbe.swift in Sources */,
+				B3DE2D28470573837FE529AB /* GyeonggiBusService.swift in Sources */,
+				7BED0D50D051B5D8C471D1BA /* JourneyActivityAttributes.swift in Sources */,
+				525B3124060B480CC99463B9 /* JourneyLocationTracker.swift in Sources */,
+				CE37CDEC8701CA31A94270E2 /* JourneyRouteDisplay.swift in Sources */,
+				0AFC0DEBF100D7413C1A1884 /* JourneyRouteSelectionIntents.swift in Sources */,
+				CA63B012CB3E87733FE0BF61 /* KakaoTransitService.swift in Sources */,
+				D06812134BD5365084793E14 /* KakaoWalkingService.swift in Sources */,
+				506E2F527C8D0048867C01F6 /* LiveActivityTestView.swift in Sources */,
+				D10A57F86220452608082C13 /* LocalSecrets.swift in Sources */,
+				BE44E980293FF74FC0966498 /* LocationPermissionManager.swift in Sources */,
+				DFEA1ECB29DD3E966521BD64 /* PreliminaryReminderService.swift in Sources */,
+				8533708F45FCB9BE16F132FA /* RecurringRoutineService.swift in Sources */,
+				6926A3A707DC4FB40B8D658A /* RefreshJourneyIntent.swift in Sources */,
+				62184C09CAD047303D33656A /* ReplenishRoutineIntent.swift in Sources */,
+				01289AA797E46C579B922155 /* RouteRecommendation.swift in Sources */,
+				33E3AC8CE7649A7A736004F4 /* RoutineEditorView.swift in Sources */,
+				06DAB49C88B8CA5055308C1B /* RoutinePlaceSearchView.swift in Sources */,
+				A2BD2BAD0EEC8132DFD7DFBC /* ShowJourneyGuidanceIntent.swift in Sources */,
+				7CE46CA1696C58BADD9A77F7 /* SubwayJourneyContext.swift in Sources */,
+				A7A684072DB5985B63EDBAE1 /* SubwayJourneyIntents.swift in Sources */,
+				470C61A9EA7392F88368162A /* SubwayJourneyRefresh.swift in Sources */,
+				6DF23E524464A50AF948F33A /* SwitchJourneyRouteIntent.swift in Sources */,
+				82ED1385E289218C1B7FAD6E /* ToggleJourneyPageIntent.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8069AC85FBAE1BCBB1528531 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1782E30C8E5EF066E6EFC2E5 /* BUSSUBPrototypeWidget */;
+			targetProxy = FB35854769AD13A6DB7122FB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		11ABBE5C304B4C157711820E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BusSubwayApp/Info.plist;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "다가오는 일정의 시작 시각과 장소를 이동 안내에 사용합니다.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "현재 위치를 확인해 이동 출발지를 계산합니다.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.joonsu.BUSSUBPrototype;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		47704AE8C2B19A6266991AB5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BusSubwayApp/Info.plist;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "다가오는 일정의 시작 시각과 장소를 이동 안내에 사용합니다.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "현재 위치를 확인해 이동 출발지를 계산합니다.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.joonsu.BUSSUBPrototype;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		554A69C0A2022F8C049C2AD4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 58;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = CQ3FX3LA62;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		6C63EA1BEB088636EB4F38DE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 58;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = CQ3FX3LA62;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C0B672DB98E8553189CE2C59 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = BusSubwayWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.joonsu.BUSSUBPrototype.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F9DD38C1ED0255320C6C01EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = BusSubwayWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.joonsu.BUSSUBPrototype.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		41C1E89337FD609883B17F3D /* Build configuration list for PBXNativeTarget "BUSSUBPrototype" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				47704AE8C2B19A6266991AB5 /* Debug */,
+				11ABBE5C304B4C157711820E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		678C1300AF5753867AECAC0D /* Build configuration list for PBXProject "BUSSUBPrototype" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6C63EA1BEB088636EB4F38DE /* Debug */,
+				554A69C0A2022F8C049C2AD4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6C7AE9BCCCFD0AC773D404FC /* Build configuration list for PBXNativeTarget "BUSSUBPrototypeWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9DD38C1ED0255320C6C01EB /* Debug */,
+				C0B672DB98E8553189CE2C59 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9219885496BE49DE18CBC394 /* Project object */;
+}

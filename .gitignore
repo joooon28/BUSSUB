@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+BusSubwayApp/LocalSecrets.swift
+.DS_Store
+__pycache__/
+*.pyc
+*.xcuserstate
+**/xcuserdata/
+DerivedData/
+.build/
